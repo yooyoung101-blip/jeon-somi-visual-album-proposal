@@ -4,6 +4,6 @@ THEBLACKLABEL 소속 아티스트 **전소미를 타깃으로 기획한 5트랙 
 
 ## Portfolio
 
-**[JEON SOMI — VISUAL 앨범 기획안 보기](https://yooyoung101-blip.github.io/jeon-somi-visual-album-proposal/)**
+**[JEON SOMI — VISUAL 앨범 기획안 보기](https://yooyoung101-blip.github.io/jeon-somi-visual-album-proposal/visual/)**
 
 > 본 프로젝트는 채용 포트폴리오를 위한 비공식 기획안이며, 전소미 및 THEBLACKLABEL의 공식 제작물이 아닙니다.
